@@ -64,4 +64,3 @@ Exibir mensagem de erro:
 
 **Status:** ❌ Não passou  
 
-Se quiser, posso também formatar isso em tabela Markdown (ótimo para GitHub/Jira) ou em formato de BDD (Gherkin).
